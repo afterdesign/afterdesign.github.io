@@ -6,7 +6,7 @@
         <a class="project-card" href="{{ .url }}">
             <div class="project-head">
                 <h4>{{ .name }}</h4>
-                {{ with .language }}<span class="project-language">{{ . }}</span>{{ end }}
+                {{ with .language }}<span class="project-language">{{ with resources.Get (printf "icons/lang/%s.svg" (lower .)) }}{{ .Content | safeHTML }}{{ end }}{{ . }}</span>{{ end }}
             </div>
             <p>{{ .description }}</p>
             <ul class="project-tags">{{ range .tags }}<li>{{ . }}</li>{{ end }}</ul>

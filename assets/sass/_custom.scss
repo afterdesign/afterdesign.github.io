@@ -81,8 +81,13 @@ html:root {
 }
 .project-head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
 .project-language {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
   font: 12px/1.3 $mono;
   color: var(--muted);
+  // Obwódka, bo biały pas polskiej flagi zlewa się z jasnym tłem.
+  svg { flex: none; width: 18px; height: 12px; border-radius: 2px; box-shadow: 0 0 0 1px var(--line); }
 }
 .project-tags {
   display: flex;

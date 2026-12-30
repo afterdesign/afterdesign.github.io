@@ -1,5 +1,6 @@
 # Projekty na stronie głównej, w tej kolejności.
-# language: język, w którym jest strona projektu (English albo Polish).
+# language: język, w którym jest strona projektu (English albo Polish);
+# flaga z assets/icons/lang/<nazwa małymi literami>.svg.
 
 [[items]]
 name = "homebrew-cooldown"
