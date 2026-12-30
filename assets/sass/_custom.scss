@@ -31,7 +31,7 @@ $mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   --line: #32363d;
 
   body { background-color: #1a1c20; }
-  .navbar .menu, .navbar .menu input[type="checkbox"]:checked ~ .trigger {
+  .navbar .menu {
     @include media-query($on-mobile) { background-color: #1a1c20; }
   }
 }
@@ -40,21 +40,23 @@ html.dark { @include dark-accents; }
 
 body { font-family: "Space Grotesk", system-ui, sans-serif; }
 
-h1, h2, h3, h4, h5, h6, code, .menu-link, .post-item-meta, .post-meta, .footer_copyright {
+h1, h2, h3, h4, h5, h6, code, .menu-link, .footer_copyright {
   font-family: $mono;
 }
-.post-item .post-item-title { font-family: inherit; }
-.post-item-meta { color: var(--muted); font-size: 13px; white-space: nowrap; margin-left: 1rem; }
 
 // Kolor. `html:root` wygrywa z regułami trybu ciemnego w theme.
 html:root {
   a:hover, .menu .menu-link.active { color: var(--accent); }
   .page-content a { color: var(--accent); }
   .page-content a:hover { text-decoration: underline; }
-  .page-content .post-item-title a { color: inherit; }
-  .post-item .post-item-title a:hover { color: var(--accent); text-decoration: none; }
-  .navbar, .post-item:not(:first-child) { border-color: var(--line); }
+  .navbar { border-color: var(--line); }
   a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+}
+
+// Bez pozycji w menu zostaje sam przełącznik trybu, więc na telefonie nic się nie rozwija.
+.navbar .menu {
+  .menu-separator, .menu-icon { display: none; }
+  input[type="checkbox"]:not(:checked) ~ .trigger { visibility: visible; clear: none; margin: .55rem 1rem 0 0; }
 }
 
 // Strona główna
@@ -101,8 +103,3 @@ html:root {
     padding: .15rem .4rem;
   }
 }
-
-// Wpis
-.header { margin-top: 5rem; }
-.post-path { margin: 0; font: 13px/1.5 $mono; color: var(--muted); span { color: var(--accent); } }
-.header .header-title { font-size: 1.7em; }

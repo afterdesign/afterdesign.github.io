@@ -1,7 +1,7 @@
 title = "Rafał Malinowski"
 baseURL = "https://malinowski.dev/"
 defaultContentLanguage = "en-gb"
-disableKinds = ["taxonomy", "term"]
+disableKinds = ["taxonomy", "term", "RSS"]
 
 [module]
   [[module.imports]]
@@ -19,26 +19,13 @@ disableKinds = ["taxonomy", "term"]
   locale = "en-gb"
   weight = 1
 
-  [[languages.en-gb.menu.main]]
-    pageRef = "/"
-    name = "home"
-    url = "/"
-    weight = 10
-  [[languages.en-gb.menu.main]]
-    pageRef = "/posts"
-    name = "posts"
-    url = "/posts/"
-    weight = 20
-
 [languages.en-gb.params]
   sitename = "Rafał Malinowski"
   description = "Infrastructure, security and compliance by trade. Small tools and home automation for fun."
   defaultColor = "auto"
-  mainSections = ["posts"]
   toc = false
   goToTop = true
   dateFormat = "2006-01-02"
-  rssFeedDescription = "summary"
 
   [languages.en-gb.params.author]
     name = "Rafał Malinowski"
@@ -52,6 +39,3 @@ disableKinds = ["taxonomy", "term"]
   [[languages.en-gb.params.socialIcons]]
     name = "linkedin"
     url = "https://www.linkedin.com/in/afterdesign"
-  [[languages.en-gb.params.socialIcons]]
-    name = "Rss"
-    url = "/index.xml"
