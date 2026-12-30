@@ -1,23 +1,23 @@
 # Projekty na stronie głównej, w tej kolejności.
-# language: ikona z assets/icons/lang/<nazwa małymi literami>.svg (Simple Icons, CC0).
+# language: język, w którym jest strona projektu (English albo Polish).
 
 [[items]]
 name = "homebrew-cooldown"
 url = "https://malinowski.dev/homebrew-cooldown/"
 description = "Installs and upgrades Homebrew packages only after a version has been out for 48 hours."
-language = "Ruby"
+language = "English"
 tags = ["homebrew", "security"]
 
 [[items]]
 name = "ha-rcem"
 url = "https://malinowski.dev/ha-rcem/"
 description = "Polish monthly energy price (RCEm) in Home Assistant, and what your exported power earned."
-language = "Python"
+language = "Polish"
 tags = ["home-assistant", "energy"]
 
 [[items]]
 name = "Waste collection in Dobra (Szczecińska)"
 url = "https://malinowski.dev/odpady-kalendarz/"
 description = "Pickup dates for every street, as calendars for Home Assistant."
-language = "Python"
+language = "Polish"
 tags = ["home-assistant", "calendar"]
