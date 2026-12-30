@@ -22,3 +22,10 @@ url = "https://malinowski.dev/odpady-kalendarz/"
 description = "Pickup dates for every street, as calendars for Home Assistant."
 language = "Polish"
 tags = ["home-assistant", "calendar"]
+
+[[items]]
+name = "Bezrzecze in 3D"
+url = "https://bezrzecznie.pl/"
+description = "Browser map of a Polish village with live buses, weather, building permits and waste pickup days."
+language = "Polish"
+tags = ["maps", "three.js", "open-data"]
