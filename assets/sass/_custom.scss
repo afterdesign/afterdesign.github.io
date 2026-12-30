@@ -77,6 +77,15 @@ html:root {
   html:root &:hover h4 { color: var(--accent); }
   p { margin: .2rem 0 .7rem; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
 }
+.project-head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+.project-language {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  font: 12px/1.3 $mono;
+  color: var(--muted);
+  svg { width: 14px; height: 14px; fill: currentColor; }
+}
 .project-tags {
   display: flex;
   flex-wrap: wrap;

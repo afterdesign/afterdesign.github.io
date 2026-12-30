@@ -10,6 +10,7 @@ mise x -- hugo server
 
 - `content/posts/`: wpisy
 - `data/projects.toml`: projekty na stronie głównej
+- `static/project/`: wspólny styl i skrypt stron projektów; korzystają z nich inne repozytoria
 - `assets/sass/_custom.scss`: pismo i kolory, nakładane na theme
 - `layouts/home.html`, `layouts/single.html`: kopie z theme'u z jedną dodaną linią; po zmianie
   wersji theme'u trzeba je porównać z oryginałem

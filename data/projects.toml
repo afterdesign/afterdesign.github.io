@@ -1,9 +1,11 @@
 # Projekty na stronie głównej, w tej kolejności.
+# language: ikona z assets/icons/lang/<nazwa małymi literami>.svg (Simple Icons, CC0).
 
 [[items]]
 name = "homebrew-cooldown"
 url = "https://malinowski.dev/homebrew-cooldown/"
 description = "Installs and upgrades Homebrew packages only after a version has been out for 48 hours."
+language = "Ruby"
 tags = ["homebrew", "security"]
 
 [[items]]
@@ -11,4 +13,5 @@ name = "ha-rcem"
 # Zmienić na https://malinowski.dev/ha-rcem/, gdy projekt dostanie swoją stronę.
 url = "https://github.com/afterdesign/ha-rcem"
 description = "Polish monthly energy price (RCEm) in Home Assistant, and what your exported power earned."
+language = "Python"
 tags = ["home-assistant", "energy"]
