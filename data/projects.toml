@@ -10,8 +10,7 @@ tags = ["homebrew", "security"]
 
 [[items]]
 name = "ha-rcem"
-# Zmienić na https://malinowski.dev/ha-rcem/, gdy projekt dostanie swoją stronę.
-url = "https://github.com/afterdesign/ha-rcem"
+url = "https://malinowski.dev/ha-rcem/"
 description = "Polish monthly energy price (RCEm) in Home Assistant, and what your exported power earned."
 language = "Python"
 tags = ["home-assistant", "energy"]
