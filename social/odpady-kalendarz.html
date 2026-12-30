@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+<style>
+  .bins { margin-top: 34px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 40px; text-align: center; font-size: 25px; line-height: 1.3; color: #eaeaea; }
+  .bins i { display: block; height: 14px; margin-bottom: 5px; border-radius: 5px; background: var(--bin); }
+  .bins b { display: grid; place-items: center; height: 124px; margin: 0 8px 10px; clip-path: polygon(0 0, 100% 0, 92% 100%, 8% 100%); background: var(--bin); color: var(--ink, #fff); font-size: 42px; }
+</style>
+<p class="path"><span>~$</span> cat odpady.ics</p>
+<h1>odpady-kalendarz</h1>
+<p>Terminy odbioru odpadów w&nbsp;Home Assistant. Gmina Dobra.</p>
+<!-- Przykład: najbliższe odbiory z bezrzecze/aloesowa.ics, stan na 30.12.2026. -->
+<div class="bins mono">
+  <div style="--bin: #2a84b8"><i></i><b>04.01</b>Papier</div>
+  <div style="--bin: #59626b"><i></i><b>05.01</b>Zmieszane</div>
+  <div style="--bin: #8a6238"><i></i><b>11.01</b>BIO</div>
+  <div style="--bin: #f8c931; --ink: #1a1c20"><i></i><b>11.01</b>Tworzywa</div>
+  <div style="--bin: #2f8a3d"><i></i><b>18.01</b>Szkło</div>
+</div>
+<p class="url">malinowski.dev</p>
+</html>

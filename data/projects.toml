@@ -14,3 +14,10 @@ url = "https://malinowski.dev/ha-rcem/"
 description = "Polish monthly energy price (RCEm) in Home Assistant, and what your exported power earned."
 language = "Python"
 tags = ["home-assistant", "energy"]
+
+[[items]]
+name = "odpady-kalendarz"
+url = "https://malinowski.dev/odpady-kalendarz/"
+description = "Waste collection dates for every street in the Dobra municipality, as calendars for Home Assistant."
+language = "Python"
+tags = ["home-assistant", "calendar"]
