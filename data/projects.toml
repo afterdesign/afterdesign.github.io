@@ -16,8 +16,8 @@ language = "Python"
 tags = ["home-assistant", "energy"]
 
 [[items]]
-name = "odpady-kalendarz"
+name = "Waste collection in Dobra (Szczecińska)"
 url = "https://malinowski.dev/odpady-kalendarz/"
-description = "Waste collection dates for every street in the Dobra municipality, as calendars for Home Assistant."
+description = "Pickup dates for every street, as calendars for Home Assistant."
 language = "Python"
 tags = ["home-assistant", "calendar"]
