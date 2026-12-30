@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+<style>
+  .rows { margin-top: 38px; display: grid; grid-template-columns: max-content 1fr max-content; gap: 16px 34px; align-items: center; font-size: 31px; line-height: 1.2; color: #eaeaea; }
+  .bar { height: 34px; background: linear-gradient(90deg, #d9b36c var(--done), #343840 0); }
+  .hold { color: #d9b36c; }
+  .ok { color: #7cc4a4; }
+  .bar.ok { background: #7cc4a4; }
+</style>
+<p class="path"><span>~$</span> brew cooldown outdated</p>
+<h1>homebrew-cooldown</h1>
+<p>Homebrew packages, 48 hours after release.</p>
+<div class="rows mono">
+  <span>hadolint</span><span class="bar" style="--done: 20%"></span><span class="hold">hold</span>
+  <span>awscli</span><span class="bar" style="--done: 60%"></span><span class="hold">hold</span>
+  <span>chatgpt</span><span class="bar ok"></span><span class="ok">ok</span>
+</div>
+<p class="url">malinowski.dev</p>
+</html>

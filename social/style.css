@@ -1,0 +1,19 @@
+/* Obrazki 1200x630 do podglądu linków (og:image). Generuje je social/render.sh. */
+@font-face { font-family: "JetBrains Mono"; font-weight: 300 700; src: url("../static/fonts/jetbrains-mono-latin-ext.woff2"); unicode-range: U+0100-02BA; }
+@font-face { font-family: "JetBrains Mono"; font-weight: 300 700; src: url("../static/fonts/jetbrains-mono-latin.woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Space Grotesk"; font-weight: 300 700; src: url("../static/fonts/space-grotesk-latin-ext.woff2"); unicode-range: U+0100-02BA; }
+@font-face { font-family: "Space Grotesk"; font-weight: 300 700; src: url("../static/fonts/space-grotesk-latin.woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+
+* { box-sizing: border-box; margin: 0; }
+body {
+  width: 1200px; height: 630px; padding: 64px 76px 56px; overflow: hidden;
+  display: flex; flex-direction: column;
+  background: #1a1c20; color: #c6c9cf;
+  border-top: 10px solid #e8736c;
+  font: 36px/1.4 "Space Grotesk";
+}
+.path, h1, .url, .mono { font-family: "JetBrains Mono"; font-variant-ligatures: none; }
+.path { font-size: 28px; color: #9aa0a8; }
+.path span { color: #e8736c; }
+h1 { font-size: 82px; line-height: 1.2; letter-spacing: -.02em; color: #f2f2f2; margin: 6px 0 12px; }
+.url { margin-top: auto; font-size: 26px; color: #9aa0a8; }

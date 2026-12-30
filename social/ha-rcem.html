@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+<style>
+  .text { width: 520px; }
+  .chart { position: absolute; right: 76px; top: 84px; width: 500px; height: 490px; display: flex; gap: 18px; align-items: flex-end; text-align: center; font-size: 25px; line-height: 1.5; color: #9aa0a8; }
+  .chart div { flex: 1; }
+  .chart b { display: block; font-size: 22px; white-space: nowrap; margin-inline: -9px; font-weight: 600; color: #eaeaea; }
+  .chart i { display: block; height: calc(var(--zl) * 1.2px); background: #7cc4a4; }
+  .chart .estimate i { background: repeating-linear-gradient(135deg, #d9b36c 0 9px, #4a4436 9px 18px); }
+</style>
+<p class="path"><span>~$</span> cat rcem.md</p>
+<h1>ha-rcem</h1>
+<p class="text">Ile zarobiła energia oddana do sieci. Cena RCEm z PSE w&nbsp;Home Assistant.</p>
+<!-- Przykładowe rozliczenie z README, kwoty brutto w zł. -->
+<div class="chart mono">
+  <div><b>318 zł</b><i style="--zl: 318"></i>cze</div>
+  <div><b>290 zł</b><i style="--zl: 290"></i>lip</div>
+  <div><b>286 zł</b><i style="--zl: 286"></i>sie</div>
+  <div><b>191 zł</b><i style="--zl: 191"></i>wrz</div>
+  <div class="estimate"><b>~106 zł</b><i style="--zl: 106"></i>paź</div>
+</div>
+<p class="url">malinowski.dev</p>
+</html>
