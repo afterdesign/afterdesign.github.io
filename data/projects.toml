@@ -1,0 +1,14 @@
+# Projekty na stronie głównej, w tej kolejności.
+
+[[items]]
+name = "homebrew-cooldown"
+url = "https://malinowski.dev/homebrew-cooldown/"
+description = "Installs and upgrades Homebrew packages only after a version has been out for 48 hours."
+tags = ["homebrew", "security"]
+
+[[items]]
+name = "ha-rcem"
+# Zmienić na https://malinowski.dev/ha-rcem/, gdy projekt dostanie swoją stronę.
+url = "https://github.com/afterdesign/ha-rcem"
+description = "Polish monthly energy price (RCEm) in Home Assistant, and what your exported power earned."
+tags = ["home-assistant", "energy"]

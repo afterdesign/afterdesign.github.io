@@ -1,0 +1,14 @@
+{{ with hugo.Data.projects.items }}
+<section class="projects">
+    <h3 class="posts-item-note">Projects</h3>
+    <div class="project-list">
+        {{ range . }}
+        <a class="project-card" href="{{ .url }}">
+            <h4>{{ .name }}</h4>
+            <p>{{ .description }}</p>
+            <ul class="project-tags">{{ range .tags }}<li>{{ . }}</li>{{ end }}</ul>
+        </a>
+        {{ end }}
+    </div>
+</section>
+{{ end }}

@@ -1,0 +1,57 @@
+title = "Rafał Malinowski"
+baseURL = "https://malinowski.dev/"
+defaultContentLanguage = "en-gb"
+disableKinds = ["taxonomy", "term"]
+
+[module]
+  [[module.imports]]
+    path = "github.com/hugo-sid/hugo-blog-awesome/v2"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[languages.en-gb]
+  label = "English"
+  locale = "en-gb"
+  weight = 1
+
+  [[languages.en-gb.menu.main]]
+    pageRef = "/"
+    name = "home"
+    url = "/"
+    weight = 10
+  [[languages.en-gb.menu.main]]
+    pageRef = "/posts"
+    name = "posts"
+    url = "/posts/"
+    weight = 20
+
+[languages.en-gb.params]
+  sitename = "Rafał Malinowski"
+  description = "Infrastructure, security and compliance by trade. Small tools and home automation for fun."
+  defaultColor = "auto"
+  mainSections = ["posts"]
+  toc = false
+  goToTop = true
+  dateFormat = "2006-01-02"
+  rssFeedDescription = "summary"
+
+  [languages.en-gb.params.author]
+    name = "Rafał Malinowski"
+    intro = "Rafał Malinowski"
+    description = "Infrastructure, security and compliance by trade. Small tools and home automation for fun."
+    avatar = "avatar.jpg" # brak pliku = brak zdjęcia
+
+  [[languages.en-gb.params.socialIcons]]
+    name = "github"
+    url = "https://github.com/afterdesign"
+  [[languages.en-gb.params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/afterdesign"
+  [[languages.en-gb.params.socialIcons]]
+    name = "Rss"
+    url = "/index.xml"

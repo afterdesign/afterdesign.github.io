@@ -1,0 +1,4 @@
+[tools]
+hugo-extended = "0.173.2"
+"github:sass/dart-sass" = "2.3.0"
+go = "1.27.5"
