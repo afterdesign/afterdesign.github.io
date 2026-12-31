@@ -10,7 +10,6 @@ mise x -- hugo server
 
 - `data/projects.toml`: projekty na stronie głównej
 - `static/project/`: wspólny styl i skrypt stron projektów; korzystają z nich inne repozytoria
-- Statystyki odwiedzin (Cloudflare Web Analytics): `layouts/home.html` i `static/project/page.js`
 - `social/`: źródła obrazków do podglądu linków; gotowe PNG leżą w repozytoriach projektów,
   a strony głównej w `static/social.png`, np.
   `./social/render.sh ha-rcem ../ha-rcem/docs/social.png`
