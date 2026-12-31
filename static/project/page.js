@@ -1,5 +1,5 @@
 // Wspólny skrypt stron projektów: tryb jasny/ciemny (ten sam wybór co na stronie głównej)
-// i przyciski kopiowania. Ładowany w <head>, żeby strona nie mignęła złym kolorem.
+// przyciski kopiowania i statystyki odwiedzin. Ładowany w <head>, żeby strona nie mignęła złym kolorem.
 const root = document.documentElement;
 const text = root.lang === "pl"
   ? { copy: "Kopiuj", copied: "Gotowe", manual: "Wciśnij ⌘C" }
@@ -36,3 +36,11 @@ document.addEventListener("DOMContentLoaded", () => {
     box.append(button);
   }
 });
+
+// Cloudflare Web Analytics, bez ciasteczek. Ten sam token co w layouts/home.html.
+// spa: false, bo inaczej każda zmiana adresu po # (np. wybór ulicy) liczy się jako odsłona.
+const stats = document.createElement("script");
+stats.type = "module";
+stats.src = "https://static.cloudflareinsights.com/beacon.min.js";
+stats.dataset.cfBeacon = JSON.stringify({ token: "9548af27e7364fb99ce20ec376872db2", spa: false });
+document.head.append(stats);

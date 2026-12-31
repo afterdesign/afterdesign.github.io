@@ -24,6 +24,8 @@
     </div>
     {{- partial "footer.html" . -}}
     {{- partial "scriptsBodyEnd.html" . -}}
+    {{/* Cloudflare Web Analytics, bez ciasteczek. Strony projektów mają go w static/project/page.js. */}}
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9548af27e7364fb99ce20ec376872db2", "spa": false}'></script>
 </body>
 
 </html>
