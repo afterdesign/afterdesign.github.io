@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prywatność | Rafał Malinowski</title>
+    <meta name="description" content="Jakie dane trafiają gdzie, gdy odwiedzasz malinowski.dev i bezrzecznie.pl." />
+    <link rel="canonical" href="https://malinowski.dev/privacy/" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/project/style.css" />
+    <script src="/project/page.js"></script>
+  </head>
+  <body>
+    <nav class="top" aria-label="Główna">
+      <a href="/">Rafał Malinowski</a>
+      <a href="#en" lang="en">english</a>
+      <button type="button" id="mode" aria-label="Przełącz tryb jasny lub ciemny">◐</button>
+    </nav>
+    <main>
+      <header>
+        <p class="path"><span>~$</span> cat privacy.md</p>
+        <h1>Prywatność</h1>
+        <p>
+          Dotyczy stron <a href="/">malinowski.dev</a> (razem ze stronami projektów)
+          i <a href="https://bezrzecznie.pl/">bezrzecznie.pl</a>. Nie ma tu kont, formularzy, reklam ani ciasteczek.
+          Samo otwarcie strony przekazuje jednak trochę danych technicznych firmom, z których usług korzystam.
+        </p>
+      </header>
+
+      <section>
+        <h2>Kto za to odpowiada</h2>
+        <p>
+          Strony prowadzi prywatnie Rafał Malinowski, administrator danych. Kontakt:
+          <a href="mailto:prywatnosc@malinowski.dev">prywatnosc@malinowski.dev</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Kto dostaje dane i po co</h2>
+        <p>Przeglądarka łączy się z poniższymi serwisami, więc każdy z nich widzi Twój adres IP i podstawowe dane o przeglądarce.</p>
+        <dl>
+          <div>
+            <dt>GitHub</dt>
+            <dd>Przechowuje i wysyła strony. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">Zapisuje adresy IP odwiedzających</a> ze względów bezpieczeństwa. Nie mam dostępu do tych zapisów.</dd>
+          </div>
+          <div>
+            <dt>Cloudflare Web Analytics</dt>
+            <dd>Liczy odwiedziny. Dostaje adres strony, stronę, z której przychodzisz, rodzaj przeglądarki i systemu oraz czas ładowania. Widzę z tego tylko zestawienia, np. liczbę wejść i kraje. Oglądane miejsce na mapie i wybrana ulica nie są wysyłane.</dd>
+          </div>
+          <div>
+            <dt>Open-Meteo</dt>
+            <dd>Tylko bezrzecznie.pl: pogoda dla Bezrzecza. <a href="https://open-meteo.com/en/terms">Usuwa logi po 90 dniach</a>.</dd>
+          </div>
+          <div>
+            <dt>ZDiTM Szczecin</dt>
+            <dd>Tylko bezrzecznie.pl: położenie autobusów i odjazdy z przystanków.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Podstawa i czas</h2>
+        <p>
+          Podstawą jest prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO): działanie i bezpieczeństwo stron,
+          pokazanie pogody i autobusów oraz wiedza, czy ktoś z tych stron korzysta. Podanie danych jest dobrowolne,
+          ale bez połączenia z serwerem strona się nie wyświetli. Nie profiluję odwiedzających
+          i nie podejmuję wobec nich zautomatyzowanych decyzji.
+        </p>
+        <p>
+          Sam nie przechowuję danych pozwalających rozpoznać odwiedzającego. O czasie przechowywania logów decydują wymienione serwisy.
+        </p>
+        <p>
+          GitHub i Cloudflare to firmy z USA, więc dane mogą tam trafić. Cloudflare powołuje się przy tym na
+          <a href="https://www.cloudflare.com/trust-hub/gdpr/">Ramy ochrony danych UE–USA i standardowe klauzule umowne</a>.
+          Zasady GitHuba opisuje jego <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">polityka prywatności</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Co zostaje w przeglądarce</h2>
+        <ul>
+          <li><strong>Lokalizacja:</strong> przycisk „Zlokalizuj mnie” na mapie działa dopiero po Twojej zgodzie. Położenie jest używane tylko w przeglądarce i nigdzie nie jest wysyłane. Adres strony zapamiętuje oglądane miejsce, więc skopiowany link może zdradzić okolicę.</li>
+          <li><strong>Wygląd:</strong> malinowski.dev zapamiętuje wybór jasnego lub ciemnego trybu, jeśli go zmienisz.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Twoje prawa</h2>
+        <p>
+          Możesz zapytać o swoje dane, poprosić o ich kopię, sprostowanie, usunięcie lub ograniczenie przetwarzania
+          i wnieść sprzeciw. Napisz na podany adres. Zwykle nie będę jednak w stanie powiązać danych z konkretną osobą.
+          Statystyki możesz też wyłączyć u siebie, blokując <code>cloudflareinsights.com</code>, np. blokerem reklam. Strony będą działać normalnie.
+        </p>
+        <p>Masz też prawo złożyć skargę do <a href="https://uodo.gov.pl/">Prezesa Urzędu Ochrony Danych Osobowych</a>.</p>
+      </section>
+
+      <section id="en" lang="en">
+        <h2>Privacy in English</h2>
+        <p>
+          This covers malinowski.dev, its project pages and bezrzecznie.pl, run privately by Rafał Malinowski, the data controller
+          (<a href="mailto:prywatnosc@malinowski.dev">prywatnosc@malinowski.dev</a>). There are no accounts, forms, ads or cookies.
+        </p>
+        <p>Your browser connects to the services below, so each of them sees your IP address and basic browser details:</p>
+        <ul>
+          <li><strong>GitHub</strong> hosts the pages and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs visitor IP addresses</a> for security. I cannot see those logs.</li>
+          <li><strong>Cloudflare Web Analytics</strong> counts visits. It receives the page address, the referring page, browser and system type, and load times. I only see totals, such as visits and countries.</li>
+          <li><strong>Open-Meteo</strong> (weather, <a href="https://open-meteo.com/en/terms">logs deleted after 90 days</a>) and <strong>ZDiTM Szczecin</strong> (live buses), on bezrzecznie.pl only.</li>
+        </ul>
+        <p>
+          The legal basis is legitimate interest (Article 6(1)(f) GDPR): running and securing the pages, showing weather and buses, and knowing whether the pages are used.
+          Providing the data is voluntary, but a page cannot load without a connection. There is no profiling or automated decision-making.
+          I keep no data that identifies a visitor; each service sets its own log retention.
+          GitHub and Cloudflare are US companies, so data may be transferred there. Cloudflare relies on the
+          <a href="https://www.cloudflare.com/trust-hub/gdpr/">EU–US Data Privacy Framework and standard contractual clauses</a>;
+          see also the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.
+        </p>
+        <p>
+          The map uses your location only if you allow it, only in your browser, and never sends it. The page address keeps the place you are viewing, so a copied link can reveal the area. malinowski.dev remembers your light or dark mode choice.
+        </p>
+        <p>
+          You can ask for access, a copy, correction, deletion or restriction, or object, by email. You can also block <code>cloudflareinsights.com</code> to opt out of analytics,
+          and complain to your data protection authority, in Poland <a href="https://uodo.gov.pl/en">UODO</a>.
+        </p>
+      </section>
+    </main>
+    <footer>Ostatnia zmiana: 31 grudnia 2026. Last updated: 31 December 2026.</footer>
+  </body>
+</html>

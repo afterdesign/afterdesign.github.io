@@ -1,9 +1,9 @@
 // Wspólny skrypt stron projektów: tryb jasny/ciemny (ten sam wybór co na stronie głównej)
-// i przyciski kopiowania. Ładowany w <head>, żeby strona nie mignęła złym kolorem.
+// przyciski kopiowania i statystyki odwiedzin. Ładowany w <head>, żeby strona nie mignęła złym kolorem.
 const root = document.documentElement;
 const text = root.lang === "pl"
-  ? { copy: "Kopiuj", copied: "Gotowe", manual: "Wciśnij ⌘C" }
-  : { copy: "Copy", copied: "Copied", manual: "Press ⌘C" };
+  ? { copy: "Kopiuj", copied: "Gotowe", manual: "Wciśnij ⌘C", privacy: "Prywatność" }
+  : { copy: "Copy", copied: "Copied", manual: "Press ⌘C", privacy: "Privacy" };
 const saved = localStorage.getItem("theme");
 if (saved === "light" || saved === "dark") root.classList.add(saved);
 
@@ -16,6 +16,14 @@ document.addEventListener("DOMContentLoaded", () => {
     root.classList.add(next);
     localStorage.setItem("theme", next);
   });
+
+  // Link do informacji o prywatności w stopce każdego projektu.
+  if (location.pathname !== "/privacy/") {
+    const link = document.createElement("a");
+    link.href = root.lang === "pl" ? "/privacy/" : "/privacy/#en";
+    link.textContent = text.privacy;
+    document.querySelector("footer")?.append(" ", link);
+  }
 
   for (const box of document.querySelectorAll(".command, .snippet")) {
     const code = box.querySelector("code");
@@ -36,3 +44,11 @@ document.addEventListener("DOMContentLoaded", () => {
     box.append(button);
   }
 });
+
+// Cloudflare Web Analytics, bez ciasteczek. Ten sam token co w layouts/home.html.
+// spa: false, bo inaczej każda zmiana adresu po # (np. wybór ulicy) liczy się jako odsłona.
+const stats = document.createElement("script");
+stats.type = "module";
+stats.src = "https://static.cloudflareinsights.com/beacon.min.js";
+stats.dataset.cfBeacon = JSON.stringify({ token: "9548af27e7364fb99ce20ec376872db2", spa: false });
+document.head.append(stats);
